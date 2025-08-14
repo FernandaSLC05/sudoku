@@ -31,7 +31,7 @@ public class Main {
         var option = -1;
         while (true){
             System.out.println("Selecione uma das opções a seguir");
-            System.out.println("1 - Iniciar um novo Jogo");
+            System.out.println("1 - Iniciiar um novo Jogo");
             System.out.println("2 - Colocar um novo número");
             System.out.println("3 - Remover um número");
             System.out.println("4 - Visualizar jogo atual");
